@@ -89,7 +89,7 @@ In this workshop, you'll:
 We'll be using a modern web application stack:
 
 - **Frontend**: React.js
-- **Backend**: Python with Django REST API Framework
+- **Backend**: Express + TypeScript for the API layer
 - **Database**: MongoDB
 - **Development Environment**: GitHub Codespaces
 
@@ -118,5 +118,5 @@ We'll be using a modern web application stack:
    - Setting up React components
    - Implementing responsive UI
    - Connecting to backend APIs
-   - Python Django business logic
+   - NodeJs, Express, TypeScript business logic
    - MongoDB data layer

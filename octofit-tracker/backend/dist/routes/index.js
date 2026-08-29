@@ -1,0 +1,20 @@
+"use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const health_js_1 = __importDefault(require("./health.js"));
+const users_js_1 = __importDefault(require("./users.js"));
+const teams_js_1 = __importDefault(require("./teams.js"));
+const activities_js_1 = __importDefault(require("./activities.js"));
+const leaderboard_js_1 = __importDefault(require("./leaderboard.js"));
+const workouts_js_1 = __importDefault(require("./workouts.js"));
+const router = (0, express_1.Router)();
+router.use('/', health_js_1.default);
+router.use('/users', users_js_1.default);
+router.use('/teams', teams_js_1.default);
+router.use('/activities', activities_js_1.default);
+router.use('/leaderboard', leaderboard_js_1.default);
+router.use('/workouts', workouts_js_1.default);
+exports.default = router;
